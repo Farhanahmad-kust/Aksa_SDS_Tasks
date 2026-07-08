@@ -1,0 +1,56 @@
+DIRECTORY SCAN RESULTS
+==============================
+
+Folders:
+------------------------------
+Folder: .git
+Path: D:\communication coach\.git
+------------------------------
+------------------------------
+Folder: app
+Path: D:\communication coach\app
+------------------------------
+------------------------------
+Folder: data
+Path: D:\communication coach\data
+------------------------------
+------------------------------
+Folder: docs
+Path: D:\communication coach\docs
+------------------------------
+------------------------------
+Folder: processing
+Path: D:\communication coach\processing
+------------------------------
+------------------------------
+Folder: tests
+Path: D:\communication coach\tests
+------------------------------
+------------------------------
+Folder: venv
+Path: D:\communication coach\venv
+------------------------------
+------------------------------
+
+Files:
+------------------------------
+File: .env
+Extension: 
+Size: 576 bytes
+Last Modified: 2025-07-27 15:43:06
+------------------------------
+File: AZURE_SETUP.md
+Extension: .md
+Size: 2590 bytes
+Last Modified: 2025-07-27 13:55:26
+------------------------------
+File: requirements.txt
+Extension: .txt
+Size: 342 bytes
+Last Modified: 2025-07-27 15:53:08
+------------------------------
+File: usage_data.json
+Extension: .json
+Size: 2060 bytes
+Last Modified: 2025-07-28 14:45:39
+------------------------------
