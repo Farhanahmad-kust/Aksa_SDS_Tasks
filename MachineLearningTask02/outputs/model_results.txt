@@ -1,0 +1,22 @@
+Titanic Survival Prediction - Model Results
+==========================================
+
+Logistic Regression Performance
+--------------------------------
+Accuracy: 0.8101
+Precision: 0.7869
+Recall: 0.6957
+F1 Score: 0.7385
+
+Decision Tree Performance
+-------------------------
+Accuracy: 0.7989
+Precision: 0.8000
+Recall: 0.6377
+F1 Score: 0.7097
+
+Model Comparison
+----------------
+              Model  Accuracy  Precision   Recall  F1 Score
+Logistic Regression  0.810056   0.786885 0.695652  0.738462
+      Decision Tree  0.798883   0.800000 0.637681  0.709677
