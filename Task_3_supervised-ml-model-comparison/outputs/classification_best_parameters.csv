@@ -1,0 +1,6 @@
+Model,Best Parameters,Best CV F1
+Tuned Logistic Regression,"{'C': 0.1, 'penalty': 'l2', 'solver': 'liblinear'}",0.9632288012446046
+Tuned KNN,"{'metric': 'manhattan', 'n_neighbors': 5, 'weights': 'uniform'}",0.9571023379605469
+Tuned Decision Tree Classifier,"{'criterion': 'entropy', 'max_depth': 6, 'min_samples_leaf': 2, 'min_samples_split': 5}",0.9328896983842206
+Tuned Random Forest Classifier,"{'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 1, 'min_samples_split': 2, 'n_estimators': 100}",0.9500936113929968
+Tuned SVM,"{'C': 1, 'gamma': 'scale', 'kernel': 'rbf'}",0.966960456423372

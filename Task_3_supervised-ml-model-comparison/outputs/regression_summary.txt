@@ -1,0 +1,35 @@
+Auto MPG Regression Model Comparison
+====================================
+
+Best Regression Model
+---------------------
+Model: Tuned Random Forest Regressor
+MAE: 1.5943
+MSE: 4.6836
+RMSE: 2.1642
+R2 Score: 0.9129
+
+Explanation
+-----------
+The best model was selected based on the highest R2 Score and the lowest MAE/RMSE values. Random Forest models usually perform well on this dataset because Auto MPG contains non-linear relationships between weight, horsepower, displacement, model year, and fuel efficiency.
+
+Combined Regression Results
+---------------------------
+                        Model      MAE       MSE     RMSE  R2 Score
+Tuned Random Forest Regressor 1.594317  4.683552 2.164152  0.912891
+      Random Forest Regressor 1.620513  4.735491 2.176118  0.911925
+Tuned Decision Tree Regressor 2.093595  7.723171 2.779059  0.856357
+            Linear Regression 2.288159  8.338657 2.887673  0.844910
+             Ridge Regression 2.284517  8.342397 2.888321  0.844840
+       Tuned Ridge Regression 2.284517  8.342397 2.888321  0.844840
+       Tuned Lasso Regression 2.289183  8.423743 2.902368  0.843327
+             Lasso Regression 2.304201  8.544037 2.923018  0.841090
+      Decision Tree Regressor 2.293750 11.462125 3.385576  0.786816
+
+Best Hyperparameters
+--------------------
+                        Model                                                                       Best Parameters  Best CV R2
+       Tuned Ridge Regression                                                                          {'alpha': 1}    0.805581
+       Tuned Lasso Regression                                                                       {'alpha': 0.01}    0.805196
+Tuned Decision Tree Regressor                       {'max_depth': 5, 'min_samples_leaf': 2, 'min_samples_split': 2}    0.798065
+Tuned Random Forest Regressor {'max_depth': 10, 'min_samples_leaf': 1, 'min_samples_split': 2, 'n_estimators': 200}    0.845236
