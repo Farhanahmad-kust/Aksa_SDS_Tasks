@@ -1,0 +1,6 @@
+Dataset,Method,Primary Strength,Important Metric,Important Limitation
+Online Shoppers,DBSCAN,Original-space separation,Silhouette = 0.6308,10.2% noise on common sample
+Online Shoppers,UMAP + K-Means,Business segmentation,Purchase-rate spread = 57.19 points,Weak compactness in original 75D space
+Digits,t-SNE + K-Means,True-label recovery,ARI = 0.8861,Cannot transform new observations
+Digits,UMAP + K-Means,Reusable nonlinear representation,ARI = 0.8063,Embedding affects original distances
+Digits,Hierarchical,Direct clustering,ARI = 0.7432,Poor scalability on large datasets

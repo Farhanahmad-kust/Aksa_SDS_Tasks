@@ -1,0 +1,7 @@
+Algorithm,Observed Cluster Separation,Computational Efficiency,Scaling Sensitivity,Outlier Sensitivity,Scalability,Interpretability,Parameter Tuning Difficulty,Suitable Applications
+K-Means,Strong for shoppers; moderate for digits,High,High,High,Excellent,High; cluster centres,Easy,"Customer segmentation, document groups, image compression"
+Hierarchical,Strong for shoppers; best direct Digits result,Low,High,Medium to high,Poor for large datasets,High; hierarchy and dendrogram,Moderate,"Taxonomies, biological grouping, small datasets"
+DBSCAN,Best shopper geometry; poor for Digits,Medium,Very high,Low; explicitly identifies noise,Moderate; poor in high dimensions,Medium; density and noise,Difficult,"Anomaly detection, spatial data, irregular clusters"
+GMM,Strong shopper separation; moderate Digits result,Medium,High,High,Moderate,High; probabilities and components,Moderate,"Soft segmentation, overlapping groups, uncertainty analysis"
+Mean Shift,Stable shopper split; poor for Digits,Low,Very high,Medium,Poor,Medium; density modes,Difficult,"Mode discovery, spatial and image segmentation"
+Spectral,Strong shoppers; moderate Digits result,Low,High,Medium,Poor to moderate,Medium; graph-based structure,Moderate to difficult,"Images, graphs and nonlinear manifold clusters"

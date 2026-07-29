@@ -1,0 +1,9 @@
+{
+    "selected_variant": "log_transformed__robust",
+    "screening_cluster_count": 2,
+    "silhouette_score": 0.5872936071381325,
+    "davies_bouldin_index": 0.6048061093498964,
+    "calinski_harabasz_index": 6817.353582189556,
+    "smallest_cluster_percentage": 6.5956575174108965,
+    "feature_dominance_ratio": 2.2191872583483865
+}

@@ -1,0 +1,22 @@
+# Core numerical and data-processing libraries
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.18.0
+
+# Machine learning
+scikit-learn==1.9.0
+joblib==1.5.3
+
+# Clustering visualization and dimensionality reduction
+matplotlib==3.11.0
+seaborn==0.13.2
+umap-learn==0.5.12
+
+# Explainable AI
+shap==0.52.0
+
+# Dataset retrieval
+ucimlrepo==0.0.7
+
+# VS Code Jupyter Notebook kernel
+ipykernel==7.3.0

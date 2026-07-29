@@ -1,0 +1,2 @@
+Method,Training Scope,Evaluation Samples,Number of Clusters,Coverage Percentage,Noise Percentage,Smallest Cluster Percentage,Silhouette Score,Davies-Bouldin Index,Calinski-Harabasz Index,Purchase-Rate Spread,Noise Purchase Rate
+Mean Shift,"2,000-session sample",2000,2,100.0,0.0,6.5,0.5910594237565984,0.557654853540656,1202.950596665651,14.57836281365693,

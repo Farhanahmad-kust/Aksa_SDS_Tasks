@@ -1,0 +1,10 @@
+{
+    "selected_variant": "low_variance_removed__minmax",
+    "screening_cluster_count": 9,
+    "retained_features": 48,
+    "silhouette_score": 0.18961127047445656,
+    "davies_bouldin_index": 1.7522472403009062,
+    "calinski_harabasz_index": 178.72508913464813,
+    "adjusted_rand_index": 0.5931484482800623,
+    "normalized_mutual_information": 0.7152137934044811
+}

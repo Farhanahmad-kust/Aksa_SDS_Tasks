@@ -1,0 +1,7 @@
+Dataset,Decision Category,Selected Method,Reason
+Online Shoppers,Best geometric separation,DBSCAN,Highest common-space Silhouette and lowest Davies-Bouldin
+Online Shoppers,Best complete-coverage clustering,Spectral Clustering,Strong separation without marking sessions as noise
+Online Shoppers,Best actionable segmentation,UMAP + K-Means,Three full-data groups with strongly different purchase rates
+Digits,Best label recovery,t-SNE + K-Means,"Highest ARI, NMI, purity and trustworthiness"
+Digits,Best reusable representation,UMAP + K-Means,High ARI/NMI and supports new-image transformation
+Digits,Best direct clustering,Hierarchical Clustering,Highest ARI/NMI among algorithms operating directly in original space

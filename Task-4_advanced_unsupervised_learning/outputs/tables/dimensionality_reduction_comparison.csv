@@ -1,0 +1,6 @@
+Method,Observed Result,Structure Preserved,Computational Efficiency,Outlier Sensitivity,Scalability,Interpretability,Transforms New Data,Tuning Difficulty,Best Use
+PCA,Preserved dominant shopper split; lost important Digits information in 2D,Global linear variance,Excellent,High,Excellent,Moderate to high,Yes,Easy,"Compression, denoising and linear visualization"
+Kernel PCA,Very strong shopper sample separation; small Digits improvement,Nonlinear kernel structure,Low to moderate,High,Poor for large datasets,Low,"Yes, but computationally expensive",Moderate to difficult,Nonlinear reduction on small or medium datasets
+ICA,Produced actionable three shopper segments; weak two-dimensional Digits result,Independent non-Gaussian signals,Moderate,High,Moderate,Moderate,Yes,Moderate,Signal separation and latent-source discovery
+t-SNE,Strongest Digits label recovery and detailed shopper visualization,Local neighbourhoods,Low,Medium,Moderate,Low,No,Moderate,Exploratory visualization of local groups
+UMAP,Strong full-data shopper segments and excellent reusable Digits representation,Local and some global structure,Moderate,Medium,Good,Low to moderate,Yes,Moderate,Reusable nonlinear visualization and clustering
